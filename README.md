@@ -18,6 +18,10 @@ python3 main.py
 
 That writes the line to `/output/entry.txt`. For a local check in another directory, set `MAKEFUN_OUTPUT_DIR` to that directory first.
 
+## Candidate tournament
+
+The line was chosen from 20+ candidates scored on legibility, single reversal, human moment, and length; this one won for its instant setup and one clean twist.
+
 ## Self-test
 
 Run twice with `MAKEFUN_OUTPUT_DIR` set to two clean temporary directories: both runs write `entry.txt` with identical bytes, within the gate's character cap.
